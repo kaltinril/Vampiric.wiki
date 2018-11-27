@@ -1,0 +1,42 @@
+Welcome to the Vampiric wiki!
+
+
+Chests:
+Coffin - Single item chest
+
+Ore:
+silver ore
+silver bar
+silver ingot
+
+Plants:
+Garlic seeds
+Garlic bulb
+
+Items:
+garlic powder
+garlic paste
+
+Weapons:
+Wooden cross
+Silver cross
+Wooden stake
+Silver Stake
+Silver arrows
+Garlic tiped arrows
+Holy water - 4 crosses surounding a bucket of water?
+
+
+Potions:
+garlic potion
+
+Entities:
+Vampire Bat - Can drain your blood
+Vampire - Does not come out in day, burns in light
+
+Blood:
+Drain level - Like health or food or armor
+
+Huts/Houses/Areas:
+Graveyard
+Mountaintop cave
