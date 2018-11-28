@@ -10,8 +10,8 @@ Ore:
 * silver block
 
 Plants:
-Garlic seeds
-Garlic bulb
+* Garlic seeds
+* Garlic bulb
 
 Items:
 * garlic powder
