@@ -6,8 +6,8 @@ Chests:
 
 Ore:
 * silver ore
-* silver bar
 * silver ingot
+* silver block
 
 Plants:
 Garlic seeds
