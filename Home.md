@@ -14,8 +14,8 @@ Plants:
 * Garlic bulb
 
 Items:
-* garlic powder
-* garlic paste
+* garlic powder [4] = bowl + garlic bulb + stick 
+* garlic paste [10] = garlic powder [4] + bucket of water
 
 Weapons:
 * Wooden cross
@@ -23,7 +23,7 @@ Weapons:
 * Wooden stake
 * Silver Stake
 * Silver arrows
-* Garlic tipped arrows
+* Garlic tipped arrows = garlic paste + however you make a tipped arrow
 * Holy water - 4 crosses surrounding a bucket of water?
 
 
