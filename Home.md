@@ -17,7 +17,7 @@ Food:
 * Garlic [done]
 
 Items:
-* garlic paste [10] = Garlic [4] + bucket of water (Shapeless)
+* garlic paste [done]
 
 Weapons:
 * Wooden cross
