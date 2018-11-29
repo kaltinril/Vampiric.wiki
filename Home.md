@@ -5,17 +5,19 @@ Chests:
 * Coffin - Single item chest
 
 Ore:
-* silver ore
-* silver ingot
-* silver block
+* silver ore [done]
+* silver ingot [done]
+* silver block [done]
 
 Plants:
-* Garlic seeds
-* Garlic bulb
+* Garlic  [done]
+* Garlic Cloves (Optional?)
+
+Food:
+* Garlic [done]
 
 Items:
-* garlic powder [4] = bowl + garlic bulb + stick 
-* garlic paste [10] = garlic powder [4] + bucket of water
+* garlic paste [10] = Garlic [4] + bucket of water (Shapeless)
 
 Weapons:
 * Wooden cross
