@@ -22,7 +22,7 @@ Items:
 Weapons:
 * Wooden cross
 * Silver cross
-* Wooden stake
+* Oak stake - [done]
 * Silver Stake
 * Silver arrows
 * Garlic tipped arrows = garlic paste + however you make a tipped arrow
@@ -42,3 +42,8 @@ Blood:
 Huts/Houses/Areas:
 * Graveyard
 * Mountaintop cave
+
+Recipes:
+* garlic_paste [done]
+* silver_block [done]
+* oak_stake
