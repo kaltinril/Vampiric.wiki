@@ -46,4 +46,4 @@ Huts/Houses/Areas:
 Recipes:
 * garlic_paste [done]
 * silver_block [done]
-* oak_stake
+* oak_stake [done]
