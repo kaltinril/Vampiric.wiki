@@ -25,12 +25,12 @@ Weapons:
 * Oak stake - [done]
 * Silver Stake
 * Silver arrows
-* Garlic tipped arrows = garlic paste + however you make a tipped arrow
+* Garlic tipped arrows [done]
 * Holy water - 4 crosses surrounding a bucket of water?
 
 
 Potions:
-* garlic potion
+* garlic Essence potion [Done]
 
 Entities:
 * Vampire Bat - Can drain your blood
@@ -47,3 +47,4 @@ Recipes:
 * garlic_paste [done]
 * silver_block [done]
 * oak_stake [done]
+* Garlic Essence potion [done]
