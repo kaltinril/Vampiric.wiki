@@ -28,6 +28,11 @@ Weapons:
 * Garlic tipped arrows [done]
 * Holy water - 4 crosses surrounding a bucket of water?
 
+Tools:
+* Silver set (sword, spade, hoe, axe, pickaxe) [Done]
+
+Armor:
+* Silver set (Chest/Legs/Feet/Head) [Done]
 
 Potions:
 * garlic Essence potion [Done]
