@@ -8,6 +8,7 @@ Ore:
 * silver ore [done]
 * silver ingot [done]
 * silver block [done]
+* silver ore world generation [done] (* May need tweaking, currently spawns in all biomes)
 
 Plants:
 * Garlic  [done]
