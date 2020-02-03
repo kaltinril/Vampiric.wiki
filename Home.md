@@ -2,7 +2,7 @@ Welcome to the Vampiric wiki!
 
 
 Chests:
-* Coffin - Single item chest
+* Coffin - 4 slot chest
 
 Ore:
 * silver ore [done]
@@ -11,7 +11,7 @@ Ore:
 
 Plants:
 * Garlic  [done]
-* Garlic Cloves (Optional?)
+* Garlic Cloves (Optional? These are the seeds it appears, will need to do this)
 
 Food:
 * Garlic [done]
@@ -25,17 +25,17 @@ Weapons:
 * Oak stake - [done]
 * Silver Stake
 * Silver arrows
-* Garlic tipped arrows [done]
+* Garlic tipped arrows [in progress]
 * Holy water - 4 crosses surrounding a bucket of water?
 
 Tools:
-* Silver set (sword, spade, hoe, axe, pickaxe) [Done]
+* Silver set (sword, shovel, hoe, axe, pickaxe) [Done]
 
 Armor:
 * Silver set (Chest/Legs/Feet/Head) [Done]
 
 Potions:
-* garlic Essence potion [Done]
+* garlic Essence potion [In progress]
 
 Entities:
 * Vampire Bat - Can drain your blood
@@ -52,4 +52,4 @@ Recipes:
 * garlic_paste [done]
 * silver_block [done]
 * oak_stake [done]
-* Garlic Essence potion [done]
+* Garlic Essence potion [In Progress]
