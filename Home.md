@@ -36,7 +36,7 @@ Armor:
 * Silver set (Chest/Legs/Feet/Head) [Done]
 
 Potions:
-* garlic Essence potion [In progress]
+* garlic Essence potion [In progress] (This is done, but needs a vampire mod to target instead of all monsters)
 
 Entities:
 * Vampire Bat - Can drain your blood
@@ -53,4 +53,4 @@ Recipes:
 * garlic_paste [done]
 * silver_block [done]
 * oak_stake [done]
-* Garlic Essence potion [In Progress]
+* Garlic Essence potion [done]
