@@ -4,10 +4,10 @@
     * Coffin
   * Ore:
   * Plants:
-    * Garlic
+    * [Garlic](https://github.com/kaltinril/Vampiric/wiki/Garlic)
     * Garlic Cloves
   * Food:
-    * Garlic
+    * [Garlic](https://github.com/kaltinril/Vampiric/wiki/Garlic)
   * Items:
     * Garlic Paste
     * Vampire Skull
