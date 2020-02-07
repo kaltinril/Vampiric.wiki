@@ -1,3 +1,3 @@
-# Home
-# Vampire
-# Werewolf
+Home
+Vampire
+Werewolf
