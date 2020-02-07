@@ -2,6 +2,7 @@ Welcome to the Vampiric wiki!
 
 ***
 # Vampires:
+***
 
 ## Chests:
 * Coffin - 4 slot chest
@@ -53,6 +54,7 @@ Welcome to the Vampiric wiki!
 
 ***
 # Werewolfs:
+***
 
 ## Ore:
 * silver ore [done]
