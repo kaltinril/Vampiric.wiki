@@ -1,7 +1,7 @@
 Welcome to the Vampiric wiki!
 
 ***
-**# Vampires:**
+# Vampires:
 
 ## Chests:
 * Coffin - 4 slot chest
