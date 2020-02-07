@@ -1,23 +1,23 @@
 * [Home](https://github.com/kaltinril/Vampiric/wiki/Home)
 * [Vampire](https://github.com/kaltinril/Vampiric/wiki/Vampire)
   * Chests
-*** Coffin - 4 slot chest
-** Ore:
-** Plants:
-* **  Garlic [done]
-Garlic Cloves (Optional? These are the seeds it appears, will need to do this)
-Food:
-Garlic [done]
-Items:
-garlic paste [done]
-Vampire Skull - Found in coffins and also possible to drop from vampires that are killed by player
-Vampire Fangs - Made by crushing a skull (Start off with just putting it in crafting table, perhaps make it use a new tool hammer?)
-Weapons:
-Wooden cross
-Oak stake - [done]
-Garlic tipped arrows [in progress]
-Holy water - 4 crosses surrounding a bucket of water?
-Vampire Mace (A mace made with vampire fangs)
-Tools:
-Armor:
+    * Coffin - 4 slot chest [Implemented in 1.12.2]
+  * Ore:
+  * Plants:
+    * Garlic [Implemented in 1.12.2, 1.15.2]
+    * Garlic Cloves
+  * Food:
+    * Garlic [Implemented in 1.12.2, 1.15.2]
+  * Items:
+    * garlic paste [Implemented in 1.12.2, 1.15.2]
+    * Vampire Skull
+    * Vampire Fangs
+  * Weapons:
+    * Wooden cross
+    * Oak stake - [Implemented in 1.12.2, 1.15.2]
+    * Garlic tipped arrows [Implemented in 1.12.2, 1.15.2]
+    * Holy water
+    * Vampire Mace
+  * Tools:
+  * Armor:
 * [Werewolf](https://github.com/kaltinril/Vampiric/wiki/Werewolf)
