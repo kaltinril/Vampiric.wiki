@@ -20,4 +20,20 @@
     * Vampire Mace
   * Tools:
   * Armor:
+  * Potions:
+    * Garlic Essence [Implemented in 1.12.2, 1.15.2]
+  * Entities:
+    * Vampire Bat
+    * Vampire
+  * Liquids
+    * Blood:
+  * UI
+    * Drain level
+  * Huts/Houses/Areas:
+    * Graveyard
+    * Mountaintop cave
+  * Recipes:
+    * Garlic Paste [[Implemented in 1.12.2, 1.15.2]]
+    * Oak Stake[[Implemented in 1.12.2, 1.15.2]]
+    * Garlic Essence potion [[Implemented in 1.12.2, 1.15.2]]
 * [Werewolf](https://github.com/kaltinril/Vampiric/wiki/Werewolf)
