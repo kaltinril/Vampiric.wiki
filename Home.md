@@ -19,6 +19,8 @@ Food:
 
 Items:
 * garlic paste [done]
+* Vampire Skull - Found in coffins and also possible to drop from vampires that are killed by player
+* Vampire Fangs - Made by crushing a skull (Start off with just putting it in crafting table, perhaps make it use a new tool hammer?)
 
 Weapons:
 * Wooden cross
@@ -28,12 +30,14 @@ Weapons:
 * Silver arrows
 * Garlic tipped arrows [in progress]
 * Holy water - 4 crosses surrounding a bucket of water?
+* Vampire Mace (A mace made with vampire fangs)
 
 Tools:
 * Silver set (sword, shovel, hoe, axe, pickaxe) [Done]
 
 Armor:
 * Silver set (Chest/Legs/Feet/Head) [Done]
+* Vampire Fang Necklace (Not sure if it should replace head slot, or if it should be a buable cross mod item?)
 
 Potions:
 * garlic Essence potion [In progress] (This is done, but needs a vampire mod to target instead of all monsters)
