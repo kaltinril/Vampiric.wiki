@@ -1,3 +1,5 @@
+[[src/main/resources/assets/vampiric/textures/item/garlic.png]]
+
 # Stats
 * **Object Type:** Item
 * **Is Crop?** Yes
