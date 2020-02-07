@@ -1,9 +1,9 @@
 * [Home](https://github.com/kaltinril/Vampiric/wiki/Home)
 * [Vampire](https://github.com/kaltinril/Vampiric/wiki/Vampire)
-* * Chests
-* * * Coffin - 4 slot chest
-* * Ore:
-* * Plants:
+** Chests
+*** Coffin - 4 slot chest
+** Ore:
+** Plants:
 * **  Garlic [done]
 Garlic Cloves (Optional? These are the seeds it appears, will need to do this)
 Food:
