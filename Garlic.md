@@ -1,4 +1,4 @@
-[[src/main/resources/assets/vampiric/textures/item/garlic.png]]
+[[Images/item/garlic.png]]
 
 # Stats
 * **Object Type:** Item
