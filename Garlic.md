@@ -1,4 +1,4 @@
-[[Images/item/garlic.png?s=200]]
+[[Images/item/garlic.png | width=100px | alt=Garlic]]
 
 # Stats
 * **Object Type:** Item
