@@ -1,4 +1,4 @@
-[[Images/item/garlic.png&s=200]]
+[[Images/item/garlic.png?s=200]]
 
 # Stats
 * **Object Type:** Item
