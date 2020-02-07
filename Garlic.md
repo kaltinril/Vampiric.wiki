@@ -1,7 +1,7 @@
 # Stats
-Object Type: Item
-Is Crop? Yes
-Is Food? Yes
+* Object Type: Item
+* Is Crop? Yes
+* Is Food? Yes
 
 # Planting
 Garlic can be planted like any other crop.
