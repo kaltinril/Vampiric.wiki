@@ -1,6 +1,7 @@
 Welcome to the Vampiric wiki!
 
-# Vampires:
+***
+**# Vampires:**
 
 ## Chests:
 * Coffin - 4 slot chest
@@ -50,6 +51,7 @@ Welcome to the Vampiric wiki!
 * oak_stake [done]
 * Garlic Essence potion [done]
 
+***
 # Werewolfs:
 
 ## Ore:
