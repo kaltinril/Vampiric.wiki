@@ -19,8 +19,12 @@ Welcome to the Vampiric wiki!
 ## Items:
 * garlic paste [done]
 * Vampire Skull - Found in coffins and also possible to drop from vampires that are killed by player
+* Vampire Bones - Found in coffins and also possible to drop from vampires
 * Vampire Fangs - Made by crushing a skull (Start off with just putting it in crafting table, perhaps make it use a new tool hammer?)
-* Vampire Dust - Found in coffins (mix into clay to make items with magical properties)
+* Vampire Dust - Found in coffins.
+
+## Blocks:
+* Vampire Clay Block - (Vampire Dust + Clay)
 
 ## Weapons:
 * Wooden cross
@@ -40,6 +44,7 @@ Welcome to the Vampiric wiki!
 ## Entities:
 * Vampire Bat - Can drain your blood
 * Vampire - Does not come out in day, burns in light
+* Clay Golem - Made from magical clay (Similar to the iron golem and the snowman)
 
 ## Blood:
 * Drain level - Like health or food or armor
@@ -64,11 +69,20 @@ Welcome to the Vampiric wiki!
 * silver block [done]
 * silver ore world generation [done] (* May need tweaking, currently spawns in all biomes)
 
+## Items:
+* Werewolf head - Drop from Werewolf (similar to other Heads in game)
+* Werewolf Claw - Drop from Werewolf
+* Werewolf Bone - Drop from Werewolf
+* Werewolf Dust - Werewolf Bone in Crafting (create pulverizer block?)
+
+## Blocks:
+* Werewolf Clay Block - (Werewolf Dust + Clay)
+
 ## Weapons:
 * Silver cross
 * Silver Stake
 * Silver arrows
-* Werewolf Claws
+* Werewolf Claw Gauntlet
 
 ## Tools:
 * Silver set (sword, shovel, hoe, axe, pickaxe) [Done]
@@ -80,6 +94,10 @@ Welcome to the Vampiric wiki!
 
 ## Recipes:
 * silver_block [done]
+
+## Huts/Houses/Areas:
+* Hermit Hut
+* Wolf Den
 
 ***
 # Mummies:
