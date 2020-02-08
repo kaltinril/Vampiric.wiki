@@ -107,10 +107,16 @@ All Ankhs: (Must give good benefits, Mummy will chase until Ankh is returned of 
 * Scarab - (Purpose?)
 
 ## Blocks
-
+* Limestone - (Needs world generation) (Limestone block + iron Ore = pulverized iron mix) 
+* Limestone Stairs
+* Limestone Slab
+* pulverized iron mix  [Using in a blast furnace to produce Purified Iron, stronger, higher enchant levels]
 
 ## Entities
 * Scarab Beetle
 
+## Baubles
+* Pearl Necklace
+* Amulets ()
 
 
