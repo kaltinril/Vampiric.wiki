@@ -81,3 +81,36 @@ Welcome to the Vampiric wiki!
 ## Recipes:
 * silver_block [done]
 
+***
+# Mummies:
+***
+
+## Info
+### Vulnerabilities:
+* Fire
+
+### Immunity
+* Death potions (necrotic)
+* Poison potions
+
+### Resistances:
+* All physical attacks reduced by 50%
+
+## Chests
+* Clam (Random chance for Pearl and meat, put in water)
+
+## Items
+All Ankhs: (Must give good benefits, Mummy will chase until Ankh is returned of it dies.)
+* Ankh of fertility (when placed near mob farms, they will have a chance to produce 2 offspring instead of 1)
+* Ankh of ______
+* Idol of the Jackal - Increase damage when held in offhand (instead of a shield)
+* Scarab - (Purpose?)
+
+## Blocks
+
+
+## Entities
+* Scarab Beetle
+
+
+
