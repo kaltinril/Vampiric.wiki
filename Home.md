@@ -20,6 +20,7 @@ Welcome to the Vampiric wiki!
 * garlic paste [done]
 * Vampire Skull - Found in coffins and also possible to drop from vampires that are killed by player
 * Vampire Fangs - Made by crushing a skull (Start off with just putting it in crafting table, perhaps make it use a new tool hammer?)
+* Vampire Dust - Found in coffins (mix into clay to make items with magical properties)
 
 ## Weapons:
 * Wooden cross
@@ -31,7 +32,7 @@ Welcome to the Vampiric wiki!
 ## Tools:
 
 ## Armor:
-* Vampire Fang Necklace (Not sure if it should replace head slot, or if it should be a buable cross mod item?)
+* Vampire Fang Necklace (Not sure if it should replace head slot, or if it should be a bauble cross mod item?)
 
 ## Potions:
 * garlic Essence potion [In progress] (This is done, but needs a vampire mod to target instead of all monsters)
@@ -46,6 +47,7 @@ Welcome to the Vampiric wiki!
 ## Huts/Houses/Areas:
 * Graveyard
 * Mountaintop cave
+* Castle
 
 ## Recipes:
 * garlic_paste [done]
@@ -53,7 +55,7 @@ Welcome to the Vampiric wiki!
 * Garlic Essence potion [done]
 
 ***
-# Werewolfs:
+# Werewolves:
 ***
 
 ## Ore:
@@ -66,12 +68,15 @@ Welcome to the Vampiric wiki!
 * Silver cross
 * Silver Stake
 * Silver arrows
+* Werewolf Claws
 
 ## Tools:
 * Silver set (sword, shovel, hoe, axe, pickaxe) [Done]
 
 ## Armor:
 * Silver set (Chest/Legs/Feet/Head) [Done]
+* Werewolf Claw necklace
+* Werewolf Armor (protects against cold if crossmod)
 
 ## Recipes:
 * silver_block [done]
