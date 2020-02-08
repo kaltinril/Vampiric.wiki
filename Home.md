@@ -75,3 +75,4 @@ Welcome to the Vampiric wiki!
 
 ## Recipes:
 * silver_block [done]
+
