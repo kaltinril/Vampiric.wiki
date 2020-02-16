@@ -42,7 +42,7 @@ Welcome to the Vampiric wiki!
 * garlic Essence potion [In progress] (This is done, but needs a vampire mod to target instead of all monsters)
 
 ## Entities:
-* Vampire Bat - Can drain your blood
+* Vampire Bat - Can drain your blood [Done-ish]
 * Vampire - Does not come out in day, burns in light
 * Clay Golem - Made from magical clay (Similar to the iron golem and the snowman)
 
