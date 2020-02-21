@@ -27,7 +27,7 @@ Welcome to the Vampiric wiki!
 * Vampire Clay Block - (Vampire Dust + Clay)
 
 ## Weapons:
-* Wooden cross
+* Wooden Holy Cross - [done]
 * Oak stake - [done]
 * Garlic tipped arrows [in progress]
 * Holy water - 4 crosses surrounding a bucket of water?
