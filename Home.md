@@ -10,7 +10,7 @@ Welcome to the Vampiric wiki!
 ## Ore:
 
 ## Plants:
-* Garlic  [done]
+* **Garlic**  [done]
 * Garlic Cloves (Optional? These are the seeds it appears, will need to do this)
 
 ## Food:
