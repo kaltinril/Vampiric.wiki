@@ -30,7 +30,7 @@ Welcome to the Vampiric wiki!
 * **Wooden Holy Cross** - [done]
 * **Oak stake** - [done]
 * **Garlic tipped arrows** [done]
-* Holy water - [Done]
+* **Holy water** - [Done]
 * Vampire Mace (A mace made with vampire fangs)
 
 ## Tools:
@@ -39,11 +39,11 @@ Welcome to the Vampiric wiki!
 * Vampire Fang Necklace (Not sure if it should replace head slot, or if it should be a bauble cross mod item?)
 
 ## Potions:
-* garlic Essence potion [In progress] (This is done, but needs a vampire mod to target instead of all monsters)
-* Holy Water (Causes Holy Burn) [Done]
+* **garlic Essence potion** [Done]
+* **Holy Water** (Causes Holy Burn) [Done]
 
 ## Entities:
-* Vampire Bat - Can drain your blood [Done-ish]
+* **Vampire Bat** - Can drain your blood [Done-ish]
 * Vampire - Does not come out in day, burns in light
 * Clay Golem - Made from magical clay (Similar to the iron golem and the snowman)
 
@@ -56,9 +56,12 @@ Welcome to the Vampiric wiki!
 * Castle
 
 ## Recipes:
-* garlic_paste [done]
-* oak_stake [done]
-* Garlic Essence potion [done]
+* **garlic_paste** [done]
+* **oak_stake** [done]
+* Garlic Essence potions [done]
+* Holy Water potions [done]
+* Holy Water Bucket [done]
+
 
 ***
 # Werewolves:
