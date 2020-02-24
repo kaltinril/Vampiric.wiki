@@ -14,7 +14,7 @@ Welcome to the Vampiric wiki!
 * Garlic Cloves (Optional? These are the seeds it appears, will need to do this)
 
 ## Food:
-* Garlic [done]
+* **Garlic** [done]
 
 ## Items:
 * garlic paste [done]
@@ -27,9 +27,9 @@ Welcome to the Vampiric wiki!
 * Vampire Clay Block - (Vampire Dust + Clay)
 
 ## Weapons:
-* Wooden Holy Cross - [done]
-* Oak stake - [done]
-* Garlic tipped arrows [in progress]
+* **Wooden Holy Cross** - [done]
+* **Oak stake** - [done]
+* **Garlic tipped arrows** [done]
 * Holy water - [Done]
 * Vampire Mace (A mace made with vampire fangs)
 
