@@ -58,9 +58,9 @@ Welcome to the Vampiric wiki!
 ## Recipes:
 * **garlic_paste** [done]
 * **oak_stake** [done]
-* Garlic Essence potions [done]
-* Holy Water potions [done]
-* Holy Water Bucket [done]
+* **Garlic Essence potions** [done]
+* **Holy Water potions** [done]
+* **Holy Water Bucket** [done]
 
 
 ***
@@ -68,10 +68,10 @@ Welcome to the Vampiric wiki!
 ***
 
 ## Ore:
-* silver ore [done]
-* silver ingot [done]
-* silver block [done]
-* silver ore world generation [done] (* May need tweaking, currently spawns in all biomes)
+* **silver ore** [done]
+* **silver ingot** [done]
+* **silver block** [done]
+* **silver ore world generation** [done] (* May need tweaking, currently spawns in all biomes)
 
 ## Items:
 * Werewolf head - Drop from Werewolf (similar to other Heads in game)
@@ -89,15 +89,15 @@ Welcome to the Vampiric wiki!
 * Werewolf Claw Gauntlet
 
 ## Tools:
-* Silver set (sword, shovel, hoe, axe, pickaxe) [Done]
+* **Silver set** (sword, shovel, hoe, axe, pickaxe) [Done]
 
 ## Armor:
-* Silver set (Chest/Legs/Feet/Head) [Done]
+* **Silver set** (Chest/Legs/Feet/Head) [Done]
 * Werewolf Claw necklace
 * Werewolf Armor (protects against cold if crossmod)
 
 ## Recipes:
-* silver_block [done]
+* **Silver Block** [done]
 
 ## Huts/Houses/Areas:
 * Hermit Hut
