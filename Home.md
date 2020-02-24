@@ -30,7 +30,7 @@ Welcome to the Vampiric wiki!
 * Wooden Holy Cross - [done]
 * Oak stake - [done]
 * Garlic tipped arrows [in progress]
-* Holy water - 4 crosses surrounding a bucket of water?
+* Holy water - [Done]
 * Vampire Mace (A mace made with vampire fangs)
 
 ## Tools:
@@ -40,6 +40,7 @@ Welcome to the Vampiric wiki!
 
 ## Potions:
 * garlic Essence potion [In progress] (This is done, but needs a vampire mod to target instead of all monsters)
+* Holy Water (Causes Holy Burn) [Done]
 
 ## Entities:
 * Vampire Bat - Can drain your blood [Done-ish]
